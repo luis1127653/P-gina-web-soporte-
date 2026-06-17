@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soporte Técnico B&L</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,#004aad,#008cff);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+.logo{
+    width:180px;
+    max-width:90%;
+    background:white;
+    padding:10px;
+    border-radius:20px;
+    margin-bottom:20px;
+    box-shadow:0 4px 15px rgba(0,0,0,.2);
+}
+
+header h1{
+    font-size:2.8rem;
+}
+
+header p{
+    margin-top:10px;
+    font-size:1.2rem;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    background:#25D366;
+    color:white;
+    padding:15px 25px;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:30px 20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:20px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+.card h2{
+    color:#004aad;
+    margin-bottom:15px;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.service{
+    background:#eef5ff;
+    padding:20px;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.service:hover{
+    transform:translateY(-5px);
+}
+
+.contacto{
+    text-align:center;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    width:65px;
+    height:65px;
+    border-radius:50%;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:32px;
+    box-shadow:0 4px 15px rgba(0,0,0,.3);
+    z-index:999;
+}
+
+.llamar{
+    background:#004aad;
+    margin-left:10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<img src="logo-bl.png" alt="Soporte Técnico B&L" class="logo">
+
+<h1>Soporte Técnico B&L</h1>
+
+<p>Tecnología confiable, soporte que responde</p>
+
+<a class="btn"
+href="https://wa.me/573117663670?text=Hola,%20necesito%20soporte%20técnico"
+target="_blank">
+📱 WhatsApp
+</a>
+
+<a class="btn llamar"
+href="tel:+573117663670">
+📞 Llamar
+</a>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>¿Quiénes Somos?</h2>
+
+<p>
+Somos una empresa dedicada al soporte técnico para hogares,
+negocios y emprendedores. Ofrecemos soluciones rápidas,
+confiables y económicas para computadores, redes,
+impresoras y software.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Nuestros Servicios</h2>
+
+<div class="services">
+
+<div class="service">
+<h3>💻 Mantenimiento de Computadores</h3>
+<p>Limpieza, optimización y reparación.</p>
+</div>
+
+<div class="service">
+<h3>⚙️ Instalación de Software</h3>
+<p>Windows, Office y programas especializados.</p>
+</div>
+
+<div class="service">
+<h3>🌐 Redes WiFi</h3>
+<p>Configuración y solución de fallas.</p>
+</div>
+
+<div class="service">
+<h3>🖨️ Impresoras</h3>
+<p>Instalación y configuración.</p>
+</div>
+
+<div class="service">
+<h3>🛡️ Eliminación de Virus</h3>
+<p>Protección y seguridad informática.</p>
+</div>
+
+<div class="service">
+<h3>📱 Soporte Remoto</h3>
+<p>Ayuda inmediata desde cualquier lugar.</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>¿Por qué elegirnos?</h2>
+
+<ul>
+<li>✅ Atención rápida</li>
+<li>✅ Precios accesibles</li>
+<li>✅ Servicio profesional</li>
+<li>✅ Soporte personalizado</li>
+<li>✅ Atención en Melgar y alrededores</li>
+</ul>
+
+</div>
+
+<div class="card contacto">
+
+<h2>Contáctanos</h2>
+
+<p><strong>Soporte Técnico B&L</strong></p>
+
+<p>📍 Melgar, Tolima</p>
+
+<p>📱 WhatsApp: 311 766 3670</p>
+
+<br>
+
+<a class="btn"
+href="https://wa.me/573117663670"
+target="_blank">
+Solicitar Soporte
+</a>
+
+</div>
+
+</div>
+
+<footer>
+
+<h3>Soporte Técnico B&L</h3>
+
+<p>Melgar, Tolima - Colombia</p>
+
+<p>WhatsApp: 311 766 3670</p>
+
+<p>© 2026 Todos los derechos reservados.</p>
+
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/573117663670?text=Hola,%20necesito%20soporte%20técnico"
+target="_blank">
+💬
+</a>
+
+</body>
+</html>
